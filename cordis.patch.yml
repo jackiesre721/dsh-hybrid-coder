@@ -1,0 +1,14 @@
+# Optional Profile Bundle: register the hybrid-coder dual-model routing policy.
+#
+# premium/local must name hand-declared providers available in the target
+# profile (e.g. llm-pi-ai routes); adjust the example values below.
+- insert:
+    - id: hybrid-coder
+      name: '@deepseek/dsh-hybrid-coder'
+      config:
+        premium:
+          provider: glm
+          model: glm-4-plus
+        local:
+          provider: ollama
+          model: qwen3:4b-32k
