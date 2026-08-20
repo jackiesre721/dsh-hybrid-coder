@@ -4,7 +4,7 @@ import InvariantService from '@deepseek-ai/dsh-invariants'
 import SessionStore, { SessionId, type Session } from '@deepseek-ai/dsh-session'
 import * as HybridInvariant from '../src/invariant.ts'
 
-const PACKAGE_NAME = '@deepseek/dsh-hybrid-coder'
+const PACKAGE_NAME = '@richie.liu/dsh-hybrid-coder'
 
 async function setup(): Promise<Context> {
   const ctx = new Context()

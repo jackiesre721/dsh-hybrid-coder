@@ -7,7 +7,7 @@
  * escalation latch, the per-turn local failure streak, and the clean premium
  * step streak), so fork, resume, and process restart recover identical routing.
  *
- * @module @deepseek/dsh-hybrid-coder
+ * @module @richie.liu/dsh-hybrid-coder
  */
 import type { Context } from '@deepseek-ai/cordis';
 import z from '@deepseek-ai/schemastery';

@@ -2,5 +2,5 @@
 # side as of the last confirmed-consistent state. Both languages carry equal authority;
 # after editing either side, bring the other along and re-record with:
 #   pnpm run verify-translation-pairing --write packages/experimental/hybrid-coder/README.md
-README.md: 9bc8220e8d63aeac323c48a5172b911c49a2d3c8
-README.zh.md: 75e3a99d453883a89a902865499d69b92ea424a9
+README.md: 47b25112e322e79d30659449267f98b14cc068b9
+README.zh.md: 7dd31c93bf754bf9491a483ffebf62fb1ff8bd02

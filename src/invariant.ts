@@ -2,7 +2,7 @@
  * Package-owned relational checks for durable `hybrid/route` events: payload
  * shape, turn/step ownership, and legal transitions.
  *
- * @module @deepseek/dsh-hybrid-coder/invariant
+ * @module @richie.liu/dsh-hybrid-coder/invariant
  */
 
 import type { Context } from '@deepseek-ai/cordis'
@@ -11,7 +11,7 @@ import type { Session, SessionEvent } from '@deepseek-ai/dsh-session'
 import { createHybridFoldState, foldHybridEvent } from './fold.ts'
 import type { HybridRouteEventData } from './types.ts'
 
-const PACKAGE_NAME = '@deepseek/dsh-hybrid-coder'
+const PACKAGE_NAME = '@richie.liu/dsh-hybrid-coder'
 
 /** Cordis companion plugin name. */
 export const name = 'hybrid-coder-invariant'

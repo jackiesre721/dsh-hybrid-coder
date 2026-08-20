@@ -2,7 +2,7 @@
  * Public configuration types and the durable `hybrid/route` session event for
  * the dual-model routing policy.
  *
- * @module @deepseek/dsh-hybrid-coder/types
+ * @module @richie.liu/dsh-hybrid-coder/types
  */
 /** The strong model route that owns planning, escalations, and recovery. */
 export interface PremiumRoute {

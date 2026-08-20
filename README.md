@@ -1,4 +1,4 @@
-# @deepseek/dsh-hybrid-coder
+# @richie.liu/dsh-hybrid-coder
 
 English | [中文](README.zh.md)
 
@@ -11,7 +11,7 @@ This plugin is a **routing policy**, not a model transport: model requests still
 After publishing to npm, install it in the target profile with one command (the package's `cordis.patch.yml` declares `dsh.bundle`, so installing also activates it as a profile layer):
 
 ```sh
-dsh plugin --profile web add @deepseek/dsh-hybrid-coder
+dsh plugin --profile web add @richie.liu/dsh-hybrid-coder
 ```
 
 Or enable it via a local tarball / overlay while developing (see "Local provider configuration (Ollama)" below). The bundled example config points at GLM + Ollama routes; override `premium`/`local` provider and model to match your environment.
@@ -59,7 +59,7 @@ When a request-level fallback flips the route mid-step, that retry step's identi
 
 ```yaml
 - id: hybrid-coder
-  name: '@deepseek/dsh-hybrid-coder'
+  name: '@richie.liu/dsh-hybrid-coder'
   config:
     premium:
       provider: glm

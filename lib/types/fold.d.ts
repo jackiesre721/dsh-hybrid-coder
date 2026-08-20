@@ -6,7 +6,7 @@
  * step streak), so fork, resume, and process restart recover identical routing
  * with no process-live state.
  *
- * @module @deepseek/dsh-hybrid-coder/fold
+ * @module @richie.liu/dsh-hybrid-coder/fold
  */
 import type { SessionEvent } from '@deepseek-ai/dsh-session';
 import type { RouteKind } from './types.ts';

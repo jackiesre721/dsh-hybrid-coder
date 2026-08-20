@@ -4,7 +4,7 @@
 # profile (e.g. llm-pi-ai routes); adjust the example values below.
 - insert:
     - id: hybrid-coder
-      name: '@deepseek/dsh-hybrid-coder'
+      name: '@richie.liu/dsh-hybrid-coder'
       config:
         premium:
           provider: glm

@@ -1,4 +1,4 @@
-# @deepseek/dsh-hybrid-coder
+# @richie.liu/dsh-hybrid-coder
 
 [English](README.md) | 中文
 
@@ -11,7 +11,7 @@
 发布到 npm 后，在目标 profile 一键安装（包内 `cordis.patch.yml` 声明了 `dsh.bundle`，安装即成为激活的 profile 层）：
 
 ```sh
-dsh plugin --profile web add @deepseek/dsh-hybrid-coder
+dsh plugin --profile web add @richie.liu/dsh-hybrid-coder
 ```
 
 或本地开发时以 tarball / overlay 方式启用（见下方「本地 provider 配置」）。默认配置示例指向 GLM + Ollama 路由，请按你的环境覆盖 `premium`/`local` 的 provider 与 model。
@@ -59,7 +59,7 @@ plan mode 状态直接从会话日志中的 `plan/mode` 事件折叠得到（`@d
 
 ```yaml
 - id: hybrid-coder
-  name: '@deepseek/dsh-hybrid-coder'
+  name: '@richie.liu/dsh-hybrid-coder'
   config:
     premium:
       provider: glm

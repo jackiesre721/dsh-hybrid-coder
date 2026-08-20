@@ -2,7 +2,7 @@
  * Builds the bounded model-facing escalation guidance appended after a local
  * tool-failure streak triggers escalation.
  *
- * @module @deepseek/dsh-hybrid-coder/guidance
+ * @module @richie.liu/dsh-hybrid-coder/guidance
  */
 /** One failed tool execution summarized for the stronger model. */
 export interface FailedToolCall {

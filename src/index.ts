@@ -7,7 +7,7 @@
  * escalation latch, the per-turn local failure streak, and the clean premium
  * step streak), so fork, resume, and process restart recover identical routing.
  *
- * @module @deepseek/dsh-hybrid-coder
+ * @module @richie.liu/dsh-hybrid-coder
  */
 
 import type { Context } from '@deepseek-ai/cordis'
@@ -63,7 +63,7 @@ export const Config: z<Config> = z.object({
   }),
 }) as unknown as z<Config>
 
-const PLUGIN_SOURCE = '@deepseek/dsh-hybrid-coder'
+const PLUGIN_SOURCE = '@richie.liu/dsh-hybrid-coder'
 const TRANSPORT_FAILURE_CODES = new Set(['TRANSPORT', 'TIMEOUT'])
 
 /** Throw on unknown or invalid deployment config before the plugin activates. */
